@@ -6,7 +6,7 @@ Here is my text
 --- | --- | ---
 |col1 text|col2 text | col3 text |
 
-
+![alt](url)
 
 | **Information type** | **Description** |
  --- | ---
@@ -17,3 +17,5 @@ Here is my text
 ## Heading 2
 
 ### Heading 3
+
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
