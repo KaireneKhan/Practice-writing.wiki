@@ -6,7 +6,7 @@ Here is my text
 --- | --- | ---
 |col1 text|col2 text | col3 text |
 
-![alt](url)
+![an image of a driver's licence](https://github.com/KaireneKhan/Practice-writing/blob/main/permis%20Sara%20dufour.png)
 
 | **Information type** | **Description** |
  --- | ---
@@ -18,4 +18,4 @@ Here is my text
 
 ### Heading 3
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+[kairene.khan@gmail.com](mailto:kairene.khan@gmail.com)
