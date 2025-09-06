@@ -21,7 +21,7 @@ Here is my text
 [kairene.khan@gmail.com](mailto:kairene.khan@gmail.com)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=WDswiT87oo8&list=RDWDswiT87oo8&start_radio=1">
+      <a href="https://www.youtube.com/watch?v=u1RIf_ovLPU&list=RDMM&start_radio=1&rv=WDswiT87oo8">
          <img src="https://img.youtube.com/vi/u1RIf_ovLPU/sddefault.jpg" style="width:100%;">
       </a>
 </div>
