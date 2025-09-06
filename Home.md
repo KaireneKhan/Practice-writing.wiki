@@ -22,6 +22,6 @@ Here is my text
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=WDswiT87oo8&list=RDWDswiT87oo8&start_radio=1">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/u1RIf_ovLPU/sddefault.jpg" style="width:100%;">
       </a>
 </div>
